@@ -18,9 +18,9 @@ Thumbs.db
 .idea/
 *.db
 *.sqlite3
-config.bat
 node_modules
-branch_structure.json
-temp_auto_push.bat
-temp_interactive_push.bat
-.gitignore
+
+# restored: rules the malware removed
+.env
+.env.*
+.vscode/
